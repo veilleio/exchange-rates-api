@@ -50,8 +50,8 @@ Get current ECB exchange rates for any supported base currency. Optionally filte
 
 | Parameter | In | Type | Required | Description |
 |---|---|---|---|---|
-| `base` | query | string | — | Base currency ISO 4217 code (defaults to EUR). |
-| `symbols` | query | string | — | Comma-separated target currency codes to filter (e.g. USD,GBP,JPY). |
+| `base` | query | string | — | Base currency, as an ISO 4217 code from the daily European Central Bank feed. **Default:** `EUR`. |
+| `symbols` | query | string | — | Comma-separated ISO 4217 codes to keep in `rates`. Omit the parameter to return the full feed. |
 
 ### Python example
 
